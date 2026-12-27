@@ -114,13 +114,11 @@ Open `http://localhost:3000`.
 
 ## 7. Important Links
 
-- **Live Demo:** `https://<your-vercel-url>.vercel.app`
-- **Health Endpoint:** `https://<your-vercel-url>.vercel.app/health`
-- **GitHub Repository:** `https://github.com/akshatx2/cloudwise`
-- **Demo Video (2–3 min):** `https://<your-drive-or-youtube-link>`
-
----
-
+- **Live Demo:** https://cloudwise-sigma-two.vercel.app
+- **Health Endpoint:** https://cloudwise-sigma-two.vercel.app/health
+- **GitHub Repository:** https://github.com/akshatx2/cloudwise
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/1SwgKyln5Fku3MxTDz-gTGdXgCLTp96-x/view?usp=drive_link
+- 
 ## 8. Declaration
 
 I confirm this project was built for the Fundamental Cloud Computing (25VA302) Cloud Hackathon 2026 by **Akshat Gupta (2500320100138), CSE 1**. I have reviewed, understood, and tested the implementation and can explain every file and calculation.
